@@ -1,3 +1,4 @@
-- [ ] Read subject
-- [ ] Write first impressions in Readme
+- [x] Read subject
+- [x] Write first impressions in Readme
 - [ ] Create Github repository
+- [ ] Functional Makefile
