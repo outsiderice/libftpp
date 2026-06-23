@@ -1,0 +1,3 @@
+- [ ] Read subject
+- [ ] Write first impressions in Readme
+- [ ] Create Github repository
